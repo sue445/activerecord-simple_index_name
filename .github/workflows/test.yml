@@ -32,6 +32,7 @@ jobs:
           - "3.3"
           - "3.4"
           - "4.0"
+          - "4.1"
         gemfile:
           - rails_5_0
           - rails_5_1
@@ -153,6 +154,12 @@ jobs:
           - ruby:    "4.0"
             gemfile: rails_5_1
           - ruby:    "4.0"
+            gemfile: rails_5_2
+          - ruby:    "4.1"
+            gemfile: rails_5_0
+          - ruby:    "4.1"
+            gemfile: rails_5_1
+          - ruby:    "4.1"
             gemfile: rails_5_2
 
     env:
