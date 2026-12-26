@@ -155,6 +155,12 @@ jobs:
             gemfile: rails_5_1
           - ruby:    "4.0"
             gemfile: rails_5_2
+          - ruby:    "4.1"
+            gemfile: rails_5_0
+          - ruby:    "4.1"
+            gemfile: rails_5_1
+          - ruby:    "4.1"
+            gemfile: rails_5_2
 
     env:
       BUNDLE_GEMFILE: gemfiles/${{ matrix.gemfile }}.gemfile
